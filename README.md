@@ -424,22 +424,6 @@ INC-2026-00003
 
 ---
 
-# 🔐 Segurança e privacidade
-
-Não devem ser publicados no repositório:
-
-- ❌ Senhas;
-- ❌ Tokens;
-- ❌ Client Secrets;
-- ❌ Connection IDs;
-- ❌ Credenciais;
-- ❌ URLs internas;
-- ❌ Dados confidenciais;
-- ❌ Exportações reais contendo dados de usuários.
-
-Para uma versão pública, recomenda-se utilizar dados fictícios nos exemplos e revisar os prints antes da publicação.
-
----
 
 # 📚 Aprendizados
 
